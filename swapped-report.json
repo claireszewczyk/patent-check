@@ -1,0 +1,206 @@
+{
+  "schema": "figure-check-v0.1",
+  "disclaimer": "Drafting aid only. This is not legal advice, not a patentability or filing opinion, and not a substitute for review by a registered patent practitioner. A passing check does not mean a drawing meets USPTO requirements.",
+  "spec_sha256": "743da91b8ce057194997417169477d8a345245e2aea949a985de0bd2cded3f56",
+  "svg_sha256": "486b96c11db9f097f97a2a5d9c2502968f68b4c40d829b7025f18feae0b231ef",
+  "findings": [
+    {
+      "code": "WRONG_TARGET",
+      "severity": "FAIL",
+      "numeral": "70",
+      "span": [
+        202,
+        204
+      ],
+      "expected_part": "quick_connect_70",
+      "expected_rect": [
+        20,
+        120,
+        90,
+        170
+      ],
+      "tip": [
+        155.0,
+        145.0
+      ],
+      "actual_hit": "quick_connect_71"
+    },
+    {
+      "code": "WRONG_TARGET",
+      "severity": "FAIL",
+      "numeral": "71",
+      "span": [
+        209,
+        211
+      ],
+      "expected_part": "quick_connect_71",
+      "expected_rect": [
+        120,
+        120,
+        190,
+        170
+      ],
+      "tip": [
+        55.0,
+        145.0
+      ],
+      "actual_hit": "quick_connect_70"
+    }
+  ],
+  "checks": [
+    {
+      "numeral": "16",
+      "span": [
+        98,
+        100
+      ],
+      "expected_part": "cartridge_assembly",
+      "expected_rect": [
+        20,
+        20,
+        90,
+        70
+      ],
+      "tip": [
+        55.0,
+        45.0
+      ],
+      "actual_hit": "cartridge_assembly"
+    },
+    {
+      "numeral": "54",
+      "span": [
+        128,
+        130
+      ],
+      "expected_part": "conduit_channel",
+      "expected_rect": [
+        120,
+        20,
+        190,
+        70
+      ],
+      "tip": [
+        155.0,
+        45.0
+      ],
+      "actual_hit": "conduit_channel"
+    },
+    {
+      "numeral": "60",
+      "span": [
+        154,
+        156
+      ],
+      "expected_part": "concentrate_chamber",
+      "expected_rect": [
+        220,
+        20,
+        290,
+        70
+      ],
+      "tip": [
+        255.0,
+        45.0
+      ],
+      "actual_hit": "concentrate_chamber"
+    },
+    {
+      "numeral": "62",
+      "span": [
+        183,
+        185
+      ],
+      "expected_part": "sight_glass",
+      "expected_rect": [
+        320,
+        20,
+        390,
+        70
+      ],
+      "tip": [
+        355.0,
+        45.0
+      ],
+      "actual_hit": "sight_glass"
+    },
+    {
+      "numeral": "70",
+      "span": [
+        202,
+        204
+      ],
+      "expected_part": "quick_connect_70",
+      "expected_rect": [
+        20,
+        120,
+        90,
+        170
+      ],
+      "tip": [
+        155.0,
+        145.0
+      ],
+      "actual_hit": "quick_connect_71"
+    },
+    {
+      "numeral": "71",
+      "span": [
+        209,
+        211
+      ],
+      "expected_part": "quick_connect_71",
+      "expected_rect": [
+        120,
+        120,
+        190,
+        170
+      ],
+      "tip": [
+        55.0,
+        145.0
+      ],
+      "actual_hit": "quick_connect_70"
+    },
+    {
+      "numeral": "73",
+      "span": [
+        224,
+        226
+      ],
+      "expected_part": "tubing_73",
+      "expected_rect": [
+        220,
+        120,
+        290,
+        170
+      ],
+      "tip": [
+        255.0,
+        145.0
+      ],
+      "actual_hit": "tubing_73"
+    },
+    {
+      "numeral": "75",
+      "span": [
+        231,
+        233
+      ],
+      "expected_part": "tubing_75",
+      "expected_rect": [
+        320,
+        120,
+        390,
+        170
+      ],
+      "tip": [
+        355.0,
+        145.0
+      ],
+      "actual_hit": "tubing_75"
+    }
+  ],
+  "status": "FAIL",
+  "mapping_sha256": "e7ce3d8ccb3c4414342b186211151d36f62b616ae13ec3f2d8e4192a01a2ef15"
+}
