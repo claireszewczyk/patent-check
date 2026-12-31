@@ -1,0 +1,152 @@
+{
+  "schema": "parts-mapping-v0.1",
+  "note": "Synthetic fixture in the style of US 9,000,000 B2 Fig. 2. Not a copy of the patent text or drawing. Offsets are zero-based UTF-8 bytes, end exclusive. FIG. 2 is a figure label, not a mapped part.",
+  "spec_sha256": "743da91b8ce057194997417169477d8a345245e2aea949a985de0bd2cded3f56",
+  "offset_unit": "utf-8-bytes",
+  "offset_base": 0,
+  "end": "exclusive",
+  "shared_phrase": {
+    "text": "Quick connects 70 and 71",
+    "note": "Shared phrase span is allowed; numerals 70 and 71 keep separate spans, part IDs, rectangles and pointers.",
+    "span_start": 187,
+    "span_end": 211
+  },
+  "parts": [
+    {
+      "numeral": "16",
+      "part_id": "cartridge_assembly",
+      "span_start": 98,
+      "span_end": 100,
+      "sha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+      "rect": [
+        20,
+        20,
+        90,
+        70
+      ],
+      "expected_tip": [
+        55,
+        45
+      ]
+    },
+    {
+      "numeral": "54",
+      "part_id": "conduit_channel",
+      "span_start": 128,
+      "span_end": 130,
+      "sha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e",
+      "rect": [
+        120,
+        20,
+        190,
+        70
+      ],
+      "expected_tip": [
+        155,
+        45
+      ]
+    },
+    {
+      "numeral": "60",
+      "part_id": "concentrate_chamber",
+      "span_start": 154,
+      "span_end": 156,
+      "sha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9",
+      "rect": [
+        220,
+        20,
+        290,
+        70
+      ],
+      "expected_tip": [
+        255,
+        45
+      ]
+    },
+    {
+      "numeral": "62",
+      "part_id": "sight_glass",
+      "span_start": 183,
+      "span_end": 185,
+      "sha256": "81b8a03f97e8787c53fe1a86bda042b6f0de9b0ec9c09357e107c99ba4d6948a",
+      "rect": [
+        320,
+        20,
+        390,
+        70
+      ],
+      "expected_tip": [
+        355,
+        45
+      ]
+    },
+    {
+      "numeral": "70",
+      "part_id": "quick_connect_70",
+      "span_start": 202,
+      "span_end": 204,
+      "sha256": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a",
+      "rect": [
+        20,
+        120,
+        90,
+        170
+      ],
+      "expected_tip": [
+        55,
+        145
+      ]
+    },
+    {
+      "numeral": "71",
+      "part_id": "quick_connect_71",
+      "span_start": 209,
+      "span_end": 211,
+      "sha256": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8",
+      "rect": [
+        120,
+        120,
+        190,
+        170
+      ],
+      "expected_tip": [
+        155,
+        145
+      ]
+    },
+    {
+      "numeral": "73",
+      "part_id": "tubing_73",
+      "span_start": 224,
+      "span_end": 226,
+      "sha256": "96061e92f58e4bdcdee73df36183fe3ac64747c81c26f6c83aada8d2aabb1864",
+      "rect": [
+        220,
+        120,
+        290,
+        170
+      ],
+      "expected_tip": [
+        255,
+        145
+      ]
+    },
+    {
+      "numeral": "75",
+      "part_id": "tubing_75",
+      "span_start": 231,
+      "span_end": 233,
+      "sha256": "f369cb89fc627e668987007d121ed1eacdc01db9e28f8bb26f358b7d8c4f08ac",
+      "rect": [
+        320,
+        120,
+        390,
+        170
+      ],
+      "expected_tip": [
+        355,
+        145
+      ]
+    }
+  ]
+}
