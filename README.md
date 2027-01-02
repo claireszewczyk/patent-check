@@ -25,3 +25,5 @@ Only the generator's SVG subset is supported. Use a single view, axis-aligned re
 Exit 0 PASS means no findings in this limited check. Exit 1 FAIL means a detected mismatch. Exit 2 HUMAN_REVIEW means uncertain inputs or geometry, taking priority over any failures. Read all findings. A changed source requires renewed human approval. Review the rendered figure manually.
 
 Drafting aid only. This is not legal advice, not a patentability or filing opinion, and not a substitute for review by a registered patent practitioner. A passing check does not mean a drawing meets USPTO requirements.
+
+If this saves you an afternoon, leaving a star helps other people find the repo.
